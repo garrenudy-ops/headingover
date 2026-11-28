@@ -159,6 +159,15 @@ input:focus,select:focus{outline:none;border-color:var(--amber)}
 .note a{color:#fff;text-underline-offset:3px}
 .done h3{color:#fff;font-size:28px}
 
+/* SMS opt-in */
+.optin{background:var(--bg-soft);border-radius:var(--r-lg);padding:28px 22px;display:flex;flex-direction:column;gap:14px;border-left:6px solid var(--amber)}
+.optin h2{font-size:clamp(26px,6vw,38px);font-weight:800}
+.optin p{font-size:17px;color:var(--text);max-width:62ch}
+.optin a.num{color:var(--ink);font-weight:700;text-underline-offset:3px}
+.optin .optin-links{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:16px}
+.optin .optin-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600;text-underline-offset:3px}
+@media (min-width:700px){.optin{padding:36px 40px}}
+
 /* Footer */
 footer{padding-block:36px 48px;border-top:1px solid var(--line);margin-top:56px;font-size:15px;color:var(--muted)}
 footer .wrap{display:flex;flex-direction:column;gap:14px}
@@ -345,6 +354,16 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--
             <h3>You&rsquo;re on the list. We&rsquo;ll be in touch.</h3>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="alerts" style="padding-top:0">
+    <div class="wrap">
+      <div class="optin">
+        <h2>Get schedule alerts by text</h2>
+        <p>Text START to <a class="num" href="sms:+12272399416">(227) 239-9416</a> for HeadingOver Schedule Alerts. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</p>
+        <p>Crew members: text JOIN plus your crew&rsquo;s code to the same number.</p>
+        <div class="optin-links"><a href="/sms-terms">SMS Terms</a><a href="/privacy">Privacy Policy</a></div>
       </div>
     </div>
   </section>
